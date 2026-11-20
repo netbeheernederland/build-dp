@@ -6,7 +6,7 @@ ENV PYTHONUNBUFFERED=1
 ENV NODE_PATH=/usr/lib/node_modules
 ENV SCRIPTS=/opt/build
 ENV SHELL=/bin/bash
-ENV ENV_URL=https://ghcr.io/netbeheernederland/build-dp:0.41
+ENV ENV_URL=https://ghcr.io/netbeheernederland/build-dp:0.42
 ENV PATH=$PATH:/opt/build
 
 # Whether in CI/CD pipeline or not. Overridden by GitHub Actions if running there.
@@ -35,7 +35,7 @@ SHELL ["/bin/bash", "-c"]
 RUN uv pip install --system \
     "linkml==1.10.0" \
     "linkml-asciidoc-generator @ git+https://github.com/netbeheernederland/linkml-asciidoc-generator.git@v0.7.1" \
-    "gen-linkml-profile @ git+https://github.com/netbeheernederland/gen-linkml-profile.git@v0.33.0" \
+    "gen-linkml-profile @ git+https://github.com/netbeheernederland/gen-linkml-profile.git@v0.50.0" \
     "check-jsonschema==0.32.0" \
     "pyshacl==0.31.0" \
     "jinja-cli==1.2.2" \
